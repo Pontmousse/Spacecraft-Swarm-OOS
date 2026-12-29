@@ -1,10 +1,11 @@
 # Welcome !
 
 This GitHub repository hosts videos and animations associated with various scientific papers and conference presentations on On-Orbit Servicing (OOS) utilizing spacecraft swarms.
-
 To explore the content, please navigate to the folders ***named after each publication*** (click the links below). Inside each folder, the corresponding README file contains the simulation results and animation videos.
 
 # Work in progress
+
+>[Experimental paper (working title to be added; target journal to be determined)](https://github.com/Pontmousse/Spacecraft-Swarm-OOS/tree/main/Experimental%20Paper%20(Work%20in%20Progress))
 
 # Published
 
