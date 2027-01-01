@@ -2,7 +2,7 @@
 
 Below are animations and result simulations for the paper:
 
->*El Ghali Asri, Jiaxing Li, Zixuan Zhang, Zheng Hong Zhu. "A ROS 2 Hardware-in-the-Loop Space-Analog Testbed for Multi-Spacecraft Operations"*
+>*El Ghali Asri, Jiaxiang Li, Zixuan Zhang, Zheng Hong Zhu. "A ROS 2 Hardware-in-the-Loop Space-Analog Testbed for Multi-Spacecraft Operations"*
 
 **Target journal:** To be determined.
 
