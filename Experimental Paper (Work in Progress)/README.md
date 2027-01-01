@@ -8,4 +8,6 @@ Below are animations and result simulations for the paper:
 
 ## Videos
 
-_Add video title, figure or result description, and link here._
+https://github.com/user-attachments/assets/d39233f1-9da4-4258-90a7-bac0f7752c0b
+
+
