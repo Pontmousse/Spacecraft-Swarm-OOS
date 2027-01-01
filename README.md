@@ -5,7 +5,7 @@ To explore the content, please navigate to the folders ***named after each publi
 
 # Work in progress
 
->["A ROS 2 Hardware-in-the-Loop Space-Analog Testbed for Multi-Spacecraft Operations"](https://github.com/Pontmousse/Spacecraft-Swarm-OOS/tree/main/Experimental%20Paper%20(Work%20in%20Progress))
+>[El Ghali Asri, Jiaxiang Li, Zixuan Zhang, Zheng Hong Zhu. "A ROS 2 Hardware-in-the-Loop Space-Analog Testbed for Multi-Spacecraft Operations"](https://github.com/Pontmousse/Spacecraft-Swarm-OOS/tree/main/Experimental%20Paper%20(Work%20in%20Progress))
 
 # Published
 
